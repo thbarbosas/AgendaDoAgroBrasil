@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-11-28T07:37:54-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-11-28T13:39:43-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -4070,6 +4070,27 @@
    "organizador": "Fruit Brasil",
    "lat": -22.74,
    "lon": -47.33
+  },
+  {
+   "id": "60ª-expoagro-dourados-2026",
+   "nome": "60ª Expoagro Dourados",
+   "tipo": "Exposição",
+   "segmentos": [
+    "Pecuária de corte",
+    "Grãos",
+    "Máquinas e tecnologia"
+   ],
+   "inicio": "2026-05-08",
+   "fim": "2026-05-17",
+   "cidade": "Dourados",
+   "uf": "MS",
+   "local": "Parque de Exposições João Humberto de Andrade Carvalho",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://www.campograndenews.com.br/cidades/interior/expoagro-celebra-60a-edicao-com-rodeio-shows-e-negocios-em-dourados",
+   "organizador": "Sindicato Rural de Dourados",
+   "lat": -22.22,
+   "lon": -54.81
   }
  ]
 }
