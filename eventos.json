@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-11-28T13:39:43-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-11-29T07:39:13-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -3441,6 +3441,27 @@
    "gratuito": true,
    "link": "https://www.fenagra.com.br/",
    "organizador": "DG Fenagra Eventos e Editora (Editora Stilo e IEG Brasil)",
+   "lat": -23.55,
+   "lon": -46.63
+  },
+  {
+   "id": "37-reuniao-anual-cbna-2027",
+   "nome": "37ª Reunião Anual do CBNA – Aves, Suínos e Bovinos",
+   "tipo": "Congresso",
+   "segmentos": [
+    "Aves e suínos",
+    "Pecuária de corte",
+    "Leite"
+   ],
+   "inicio": "2027-05-11",
+   "fim": "2027-05-13",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "Distrito Anhembi (simultânea à Fenagra)",
+   "preco": "Inscrições pagas; consulte o site oficial",
+   "gratuito": false,
+   "link": "https://www.cbna.com.br/",
+   "organizador": "Colégio Brasileiro de Nutrição Animal (CBNA)",
    "lat": -23.55,
    "lon": -46.63
   },
