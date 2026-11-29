@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-11-29T07:39:13-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-11-29T13:40:32-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -669,6 +669,27 @@
    "lon": -51.94
   },
   {
+   "id": "60ª-expoagro-dourados-2026",
+   "nome": "60ª Expoagro Dourados",
+   "tipo": "Exposição",
+   "segmentos": [
+    "Pecuária de corte",
+    "Grãos",
+    "Máquinas e tecnologia"
+   ],
+   "inicio": "2026-05-08",
+   "fim": "2026-05-17",
+   "cidade": "Dourados",
+   "uf": "MS",
+   "local": "Parque de Exposições João Humberto de Andrade Carvalho",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://www.campograndenews.com.br/cidades/interior/expoagro-celebra-60a-edicao-com-rodeio-shows-e-negocios-em-dourados",
+   "organizador": "Sindicato Rural de Dourados",
+   "lat": -22.22,
+   "lon": -54.81
+  },
+  {
    "id": "agrobalsas-2026",
    "nome": "AgroBalsas 2026",
    "tipo": "Feira",
@@ -789,26 +810,6 @@
    "lon": -38.97
   },
   {
-   "id": "herbishow-2026",
-   "nome": "25º Herbishow 2026",
-   "tipo": "Simpósio",
-   "segmentos": [
-    "Grãos",
-    "Cana e bioenergia"
-   ],
-   "inicio": "2026-05-13",
-   "fim": "2026-05-14",
-   "cidade": "Ribeirão Preto",
-   "uf": "SP",
-   "local": "Multiplan Hall",
-   "preco": "Consulte no site oficial",
-   "gratuito": false,
-   "link": "http://www.ideaonline.com.br/25herbishow",
-   "organizador": "Grupo IDEA",
-   "lat": -21.18,
-   "lon": -47.81
-  },
-  {
    "id": "fenasul-expoleite-2026",
    "nome": "Fenasul Expoleite 2026",
    "tipo": "Exposição",
@@ -827,6 +828,26 @@
    "organizador": "Governo do RS (Seapi)",
    "lat": -29.85,
    "lon": -51.18
+  },
+  {
+   "id": "herbishow-2026",
+   "nome": "25º Herbishow 2026",
+   "tipo": "Simpósio",
+   "segmentos": [
+    "Grãos",
+    "Cana e bioenergia"
+   ],
+   "inicio": "2026-05-13",
+   "fim": "2026-05-14",
+   "cidade": "Ribeirão Preto",
+   "uf": "SP",
+   "local": "Multiplan Hall",
+   "preco": "Consulte no site oficial",
+   "gratuito": false,
+   "link": "http://www.ideaonline.com.br/25herbishow",
+   "organizador": "Grupo IDEA",
+   "lat": -21.18,
+   "lon": -47.81
   },
   {
    "id": "acricorte-2026",
@@ -2103,6 +2124,25 @@
    "lon": -41.41
   },
   {
+   "id": "4-encontro-nacional-cadecs-aves-suinos-2026",
+   "nome": "4º Encontro Nacional das CADECs de Aves e Suínos",
+   "tipo": "Encontro",
+   "segmentos": [
+    "Aves e suínos"
+   ],
+   "inicio": "2026-11-10",
+   "fim": "2026-11-11",
+   "cidade": "Brasília",
+   "uf": "DF",
+   "local": "Sede da CNA",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://cnabrasil.org.br/noticias/cna-promove-4o-encontro-nacional-das-cadecs-de-aves-e-suinos-em-brasilia",
+   "organizador": "Confederação da Agricultura e Pecuária do Brasil (CNA)",
+   "lat": -15.79,
+   "lon": -47.88
+  },
+  {
    "id": "conacredi-agro-2026",
    "nome": "Conacredi Agro 2026 – Congresso Nacional de Crédito no Agronegócio",
    "tipo": "Congresso",
@@ -2160,26 +2200,6 @@
    "organizador": "Frísia",
    "lat": -24.95,
    "lon": -50.1
-  },
-  {
-   "id": "tecsem-2026",
-   "nome": "4º Tecsem 2026 – cadeia de sementes",
-   "tipo": "Encontro",
-   "segmentos": [
-    "Grãos",
-    "Gestão e mercado"
-   ],
-   "inicio": "2026-11-12",
-   "fim": "2026-11-13",
-   "cidade": "Fortaleza",
-   "uf": "CE",
-   "local": "Fábrica de Negócios (Hotel Praia Centro)",
-   "preco": "Consulte com o organizador",
-   "gratuito": false,
-   "link": "https://www.revistacultivar.com.br/eventos/tecsem",
-   "organizador": "Image Pesquisas",
-   "lat": -3.73,
-   "lon": -38.52
   },
   {
    "id": "e-agro-2026",
@@ -2243,6 +2263,26 @@
    "organizador": "Faesp/Senar-SP",
    "lat": -23.1,
    "lon": -48.93
+  },
+  {
+   "id": "tecsem-2026",
+   "nome": "4º Tecsem 2026 – cadeia de sementes",
+   "tipo": "Encontro",
+   "segmentos": [
+    "Grãos",
+    "Gestão e mercado"
+   ],
+   "inicio": "2026-11-12",
+   "fim": "2026-11-13",
+   "cidade": "Fortaleza",
+   "uf": "CE",
+   "local": "Fábrica de Negócios (Hotel Praia Centro)",
+   "preco": "Consulte com o organizador",
+   "gratuito": false,
+   "link": "https://www.revistacultivar.com.br/eventos/tecsem",
+   "organizador": "Image Pesquisas",
+   "lat": -3.73,
+   "lon": -38.52
   },
   {
    "id": "1-feira-agroexperts-amparo-aves-2026",
@@ -3019,25 +3059,6 @@
    "lon": -48.19
   },
   {
-   "id": "simpósio-brasil-sul-de-avicultura-2027",
-   "nome": "27º Simpósio Brasil Sul de Avicultura 2027",
-   "tipo": "Congresso",
-   "segmentos": [
-    "Aves e suínos"
-   ],
-   "inicio": "2027-04-06",
-   "fim": "2027-04-08",
-   "cidade": "Chapecó",
-   "uf": "SC",
-   "local": "Centro de Eventos Plínio Arlindo de Nes",
-   "preco": "Inscrição paga",
-   "gratuito": false,
-   "link": "https://nucleovet.com.br/simposios/avicultura",
-   "organizador": "Nucleovet",
-   "lat": -27.1,
-   "lon": -52.62
-  },
-  {
    "id": "fruit-attraction-sao-paulo-2027",
    "nome": "Fruit Attraction São Paulo 2027",
    "tipo": "Feira",
@@ -3055,6 +3076,25 @@
    "organizador": "IFEMA Madrid",
    "lat": -23.55,
    "lon": -46.63
+  },
+  {
+   "id": "simpósio-brasil-sul-de-avicultura-2027",
+   "nome": "27º Simpósio Brasil Sul de Avicultura 2027",
+   "tipo": "Congresso",
+   "segmentos": [
+    "Aves e suínos"
+   ],
+   "inicio": "2027-04-06",
+   "fim": "2027-04-08",
+   "cidade": "Chapecó",
+   "uf": "SC",
+   "local": "Centro de Eventos Plínio Arlindo de Nes",
+   "preco": "Inscrição paga",
+   "gratuito": false,
+   "link": "https://nucleovet.com.br/simposios/avicultura",
+   "organizador": "Nucleovet",
+   "lat": -27.1,
+   "lon": -52.62
   },
   {
    "id": "11ª-expoagro-santo-cristo",
@@ -3366,6 +3406,27 @@
    "lon": -51.94
   },
   {
+   "id": "37-reuniao-anual-cbna-2027",
+   "nome": "37ª Reunião Anual do CBNA – Aves, Suínos e Bovinos",
+   "tipo": "Congresso",
+   "segmentos": [
+    "Aves e suínos",
+    "Pecuária de corte",
+    "Leite"
+   ],
+   "inicio": "2027-05-11",
+   "fim": "2027-05-13",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "local": "Distrito Anhembi (simultânea à Fenagra)",
+   "preco": "Inscrições pagas; consulte o site oficial",
+   "gratuito": false,
+   "link": "https://www.cbna.com.br/",
+   "organizador": "Colégio Brasileiro de Nutrição Animal (CBNA)",
+   "lat": -23.55,
+   "lon": -46.63
+  },
+  {
    "id": "confinar-2027",
    "nome": "Confinar 2027",
    "tipo": "Simpósio",
@@ -3445,27 +3506,6 @@
    "lon": -46.63
   },
   {
-   "id": "37-reuniao-anual-cbna-2027",
-   "nome": "37ª Reunião Anual do CBNA – Aves, Suínos e Bovinos",
-   "tipo": "Congresso",
-   "segmentos": [
-    "Aves e suínos",
-    "Pecuária de corte",
-    "Leite"
-   ],
-   "inicio": "2027-05-11",
-   "fim": "2027-05-13",
-   "cidade": "São Paulo",
-   "uf": "SP",
-   "local": "Distrito Anhembi (simultânea à Fenagra)",
-   "preco": "Inscrições pagas; consulte o site oficial",
-   "gratuito": false,
-   "link": "https://www.cbna.com.br/",
-   "organizador": "Colégio Brasileiro de Nutrição Animal (CBNA)",
-   "lat": -23.55,
-   "lon": -46.63
-  },
-  {
    "id": "fenasul-expoleite-2027",
    "nome": "Fenasul Expoleite 2027",
    "tipo": "Exposição",
@@ -3527,25 +3567,6 @@
    "lon": -45.51
   },
   {
-   "id": "sinsui-2027",
-   "nome": "SINSUI 2027 – Simpósio Internacional de Suinocultura",
-   "tipo": "Simpósio",
-   "segmentos": [
-    "Aves e suínos"
-   ],
-   "inicio": "2027-05-18",
-   "fim": "2027-05-20",
-   "cidade": "Porto Alegre",
-   "uf": "RS",
-   "local": "A confirmar no site",
-   "preco": "Inscrições pagas; consulte o site oficial",
-   "gratuito": false,
-   "link": "https://www.sinsui.com.br/",
-   "organizador": "Setor de Suínos da UFRGS",
-   "lat": -30.03,
-   "lon": -51.23
-  },
-  {
    "id": "showtec-2027",
    "nome": "Showtec 2027",
    "tipo": "Feira",
@@ -3564,6 +3585,25 @@
    "organizador": "Fundação MS",
    "lat": -21.61,
    "lon": -55.17
+  },
+  {
+   "id": "sinsui-2027",
+   "nome": "SINSUI 2027 – Simpósio Internacional de Suinocultura",
+   "tipo": "Simpósio",
+   "segmentos": [
+    "Aves e suínos"
+   ],
+   "inicio": "2027-05-18",
+   "fim": "2027-05-20",
+   "cidade": "Porto Alegre",
+   "uf": "RS",
+   "local": "A confirmar no site",
+   "preco": "Inscrições pagas; consulte o site oficial",
+   "gratuito": false,
+   "link": "https://www.sinsui.com.br/",
+   "organizador": "Setor de Suínos da UFRGS",
+   "lat": -30.03,
+   "lon": -51.23
   },
   {
    "id": "zootec-2027",
@@ -3607,25 +3647,6 @@
    "preco": "Pré-venda congressista R$ 395"
   },
   {
-   "id": "expocitros-2027",
-   "nome": "52ª Expocitros e Semana da Citricultura 2027",
-   "tipo": "Feira",
-   "segmentos": [
-    "Hortifrúti e flores"
-   ],
-   "inicio": "2027-06-01",
-   "fim": "2027-06-04",
-   "cidade": "Cordeirópolis",
-   "uf": "SP",
-   "local": "Centro de Citricultura Sylvio Moreira (IAC)",
-   "preco": "Consulte no site oficial",
-   "gratuito": false,
-   "link": "https://www.coisasdaroca.com/feiras-agropecuarias/expocitros-2027.html",
-   "organizador": "IAC – Centro de Citricultura Sylvio Moreira",
-   "lat": -22.48,
-   "lon": -47.46
-  },
-  {
    "id": "alimenta-2027",
    "nome": "Alimenta 2027 – Congresso e Feira da Proteína Animal",
    "tipo": "Congresso",
@@ -3646,6 +3667,25 @@
    "lat": -24.96,
    "lon": -53.46,
    "dataAprox": "Data de 2027 ainda não divulgada pelo organizador. Edições anteriores: junho"
+  },
+  {
+   "id": "expocitros-2027",
+   "nome": "52ª Expocitros e Semana da Citricultura 2027",
+   "tipo": "Feira",
+   "segmentos": [
+    "Hortifrúti e flores"
+   ],
+   "inicio": "2027-06-01",
+   "fim": "2027-06-04",
+   "cidade": "Cordeirópolis",
+   "uf": "SP",
+   "local": "Centro de Citricultura Sylvio Moreira (IAC)",
+   "preco": "Consulte no site oficial",
+   "gratuito": false,
+   "link": "https://www.coisasdaroca.com/feiras-agropecuarias/expocitros-2027.html",
+   "organizador": "IAC – Centro de Citricultura Sylvio Moreira",
+   "lat": -22.48,
+   "lon": -47.46
   },
   {
    "id": "21ª-bahia-farm-show",
@@ -4091,27 +4131,6 @@
    "organizador": "Fruit Brasil",
    "lat": -22.74,
    "lon": -47.33
-  },
-  {
-   "id": "60ª-expoagro-dourados-2026",
-   "nome": "60ª Expoagro Dourados",
-   "tipo": "Exposição",
-   "segmentos": [
-    "Pecuária de corte",
-    "Grãos",
-    "Máquinas e tecnologia"
-   ],
-   "inicio": "2026-05-08",
-   "fim": "2026-05-17",
-   "cidade": "Dourados",
-   "uf": "MS",
-   "local": "Parque de Exposições João Humberto de Andrade Carvalho",
-   "preco": "Consulte o organizador",
-   "gratuito": false,
-   "link": "https://www.campograndenews.com.br/cidades/interior/expoagro-celebra-60a-edicao-com-rodeio-shows-e-negocios-em-dourados",
-   "organizador": "Sindicato Rural de Dourados",
-   "lat": -22.22,
-   "lon": -54.81
   }
  ]
 }
