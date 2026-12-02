@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-02T07:39:53-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-02T13:38:12-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -305,6 +305,27 @@
    "lon": -45.8
   },
   {
+   "id": "mercoagro-2026",
+   "nome": "Mercoagro 2026 – Feira Internacional de Negócios, Processamento e Industrialização da Carne",
+   "tipo": "Feira",
+   "segmentos": [
+    "Aves e suínos",
+    "Pecuária de corte",
+    "Máquinas e tecnologia"
+   ],
+   "inicio": "2026-03-17",
+   "fim": "2026-03-20",
+   "cidade": "Chapecó",
+   "uf": "SC",
+   "local": "Parque de Exposições Dr. Valmor Ernesto Lunardi",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://www.gazetadopovo.com.br/santa-catarina/mercoagro-2026-projeta-um-bilhao-negocios-chapeco/",
+   "organizador": "ACIC – Associação Comercial e Industrial de Chapecó",
+   "lat": -27.1,
+   "lon": -52.62
+  },
+  {
    "id": "27-seminario-mecanizacao-producao-cana-2026",
    "nome": "27º Seminário de Mecanização e Produção de Cana",
    "tipo": "Simpósio",
@@ -527,6 +548,25 @@
    "organizador": "Minas Agro Tech",
    "lat": -21.55,
    "lon": -45.43
+  },
+  {
+   "id": "4-feira-agroexperts-boituva-aves-suinos-2026",
+   "nome": "4ª Feira AgroExperts Boituva – Aves e Suínos",
+   "tipo": "Feira",
+   "segmentos": [
+    "Aves e suínos"
+   ],
+   "inicio": "2026-04-17",
+   "fim": "2026-04-17",
+   "cidade": "Boituva",
+   "uf": "SP",
+   "local": "Centro Municipal de Eventos",
+   "preco": "Entrada gratuita",
+   "gratuito": true,
+   "link": "https://www.noticiasagricolas.com.br/noticias/granjeiros/418321-feira-agro-experts-em-boituva-reune-cadeia-de-aves-e-suinos-para-discutir-sanidade-e-produtividade.html",
+   "organizador": "AgroExperts",
+   "lat": -23.28,
+   "lon": -47.67
   },
   {
    "id": "norte-show-2026",
@@ -4051,6 +4091,26 @@
    "lon": -43.1729
   },
   {
+   "id": "merco-agrolacteos-2027",
+   "nome": "Merco Agrolácteos 2027 (Mercoagro Lácteos)",
+   "tipo": "Feira",
+   "segmentos": [
+    "Leite",
+    "Máquinas e tecnologia"
+   ],
+   "inicio": "2027-09-14",
+   "fim": "2027-09-16",
+   "cidade": "Chapecó",
+   "uf": "SC",
+   "local": "Chapecó (local a confirmar pelo organizador)",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://boca.com.br/agronegocio/chapeco-se-destaca-com-merco-agrolacteos",
+   "organizador": "ACIC – Associação Comercial e Industrial de Chapecó",
+   "lat": -27.1,
+   "lon": -52.62
+  },
+  {
    "id": "porkexpo-2027",
    "nome": "PorkExpo 2027",
    "tipo": "Congresso",
@@ -4069,6 +4129,25 @@
    "organizador": "",
    "lat": -25.52,
    "lon": -54.59
+  },
+  {
+   "id": "xxx-congresso-brasileiro-de-fruticultura-2027",
+   "nome": "XXX Congresso Brasileiro de Fruticultura",
+   "tipo": "Congresso",
+   "segmentos": [
+    "Hortifrúti e flores"
+   ],
+   "inicio": "2027-09-27",
+   "fim": "2027-10-01",
+   "cidade": "Petrolina",
+   "uf": "PE",
+   "local": "Petrolina (local a ser divulgado pelo organizador)",
+   "preco": "Inscrição paga (valores a definir)",
+   "gratuito": false,
+   "link": "https://www.fruticultura.org/cbfruticultura/",
+   "organizador": "Sociedade Brasileira de Fruticultura (SBF)",
+   "lat": -9.39,
+   "lon": -40.5
   },
   {
    "id": "avesui-2027",
