@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-02T13:38:12-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-03T07:39:45-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -3271,7 +3271,7 @@
    "cidade": "Campo Novo do Parecis",
    "uf": "MT",
    "local": "Parque de Exposições Odenir Ortolan",
-   "preco": "Edição 2027 cancelada pelo Sindicato Rural de Campo Novo do Parecis (anúncio de out/2026); sem previsão de retomada",
+   "preco": "Edição 2027 cancelada pelo Sindicato Rural de Campo Novo do Parecis (anúncio de nov/2026); sem previsão de retomada",
    "gratuito": false,
    "link": "https://www.nortaomt.com.br/crise-no-agro-leva-ao-cancelamento-da-parecis-superagro-em-mt-e-da-exposul-em-ms-para-2027/",
    "organizador": "Sindicato Rural de Campo Novo do Parecis",
@@ -3695,18 +3695,17 @@
     "Pecuária de corte",
     "Leite"
    ],
-   "inicio": "2027-06-01",
-   "fim": "2027-06-30",
+   "inicio": "2027-06-15",
+   "fim": "2027-06-17",
    "cidade": "Cascavel",
    "uf": "PR",
-   "local": "Espaço Show Rural Digital, parque do Show Rural Coopavel",
+   "local": "Parque Tecnológico Coopavel (BR-277, km 577)",
    "preco": "Consulte o organizador",
    "gratuito": false,
-   "link": "https://opresenterural.com.br/alimenta-2027-leva-congresso-e-feira-da-proteina-animal-para-cascavel/",
+   "link": "https://alimentaexpo.com.br/",
    "organizador": "O Presente Rural, Sindiavipar e Hollus Comunicação e Eventos",
    "lat": -24.96,
-   "lon": -53.46,
-   "dataAprox": "Data de 2027 ainda não divulgada pelo organizador. Edições anteriores: junho"
+   "lon": -53.46
   },
   {
    "id": "expocitros-2027",
