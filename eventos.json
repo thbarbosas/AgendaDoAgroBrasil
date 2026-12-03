@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-03T07:39:45-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-03T13:44:45-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -3687,27 +3687,6 @@
    "preco": "Pré-venda congressista R$ 395"
   },
   {
-   "id": "alimenta-2027",
-   "nome": "Alimenta 2027 – Congresso e Feira da Proteína Animal",
-   "tipo": "Congresso",
-   "segmentos": [
-    "Aves e suínos",
-    "Pecuária de corte",
-    "Leite"
-   ],
-   "inicio": "2027-06-15",
-   "fim": "2027-06-17",
-   "cidade": "Cascavel",
-   "uf": "PR",
-   "local": "Parque Tecnológico Coopavel (BR-277, km 577)",
-   "preco": "Consulte o organizador",
-   "gratuito": false,
-   "link": "https://alimentaexpo.com.br/",
-   "organizador": "O Presente Rural, Sindiavipar e Hollus Comunicação e Eventos",
-   "lat": -24.96,
-   "lon": -53.46
-  },
-  {
    "id": "expocitros-2027",
    "nome": "52ª Expocitros e Semana da Citricultura 2027",
    "tipo": "Feira",
@@ -3786,6 +3765,27 @@
    "organizador": "",
    "lat": -18.45,
    "lon": -50.45
+  },
+  {
+   "id": "alimenta-2027",
+   "nome": "Alimenta 2027 – Congresso e Feira da Proteína Animal",
+   "tipo": "Congresso",
+   "segmentos": [
+    "Aves e suínos",
+    "Pecuária de corte",
+    "Leite"
+   ],
+   "inicio": "2027-06-15",
+   "fim": "2027-06-17",
+   "cidade": "Cascavel",
+   "uf": "PR",
+   "local": "Parque Tecnológico Coopavel (BR-277, km 577)",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://alimentaexpo.com.br/",
+   "organizador": "O Presente Rural, Sindiavipar e Hollus Comunicação e Eventos",
+   "lat": -24.96,
+   "lon": -53.46
   },
   {
    "id": "32ª-hortitec",
@@ -4168,6 +4168,25 @@
    "lat": -24.96,
    "lon": -53.46,
    "dataAprox": "Data de 2027 ainda não divulgada pelo organizador. Edições anteriores: outubro"
+  },
+  {
+   "id": "viii-irchlb-congresso-greening-2027",
+   "nome": "VIII IRCHLB – Congresso Internacional de Greening (com XXIV Conferência IOCV)",
+   "tipo": "Congresso",
+   "segmentos": [
+    "Hortifrúti e flores"
+   ],
+   "inicio": "2027-10-25",
+   "fim": "2027-10-29",
+   "cidade": "Ribeirão Preto",
+   "uf": "SP",
+   "local": "Multiplan Hall",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://www.fundecitrus.com.br/noticias/brasil-sediara-proximo-congresso-internacional-de-greening-irchlb-em-2027/",
+   "organizador": "Fundecitrus / IOCV",
+   "lat": -21.18,
+   "lon": -47.81
   },
   {
    "id": "semana-internacional-do-café-2027",
