@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-04T07:44:21-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-04T13:39:11-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -4227,6 +4227,26 @@
    "organizador": "Fruit Brasil",
    "lat": -22.74,
    "lon": -47.33
+  },
+  {
+   "id": "tecnoagro-2027",
+   "nome": "TecnoAgro 2027",
+   "tipo": "Feira",
+   "segmentos": [
+    "Grãos",
+    "Máquinas e tecnologia"
+   ],
+   "inicio": "2027-03-16",
+   "fim": "2027-03-18",
+   "cidade": "Chapadão do Sul",
+   "uf": "MS",
+   "local": "Fundação Chapadão",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://www.instagram.com/tecnoagro.oficial/",
+   "organizador": "Fundação Chapadão",
+   "lat": -18.79,
+   "lon": -52.62
   }
  ]
 }
