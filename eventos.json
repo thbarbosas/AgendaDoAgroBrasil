@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-04T13:39:11-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-05T07:39:44-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -2463,24 +2463,25 @@
    "lon": -50.87
   },
   {
-   "id": "conecta-agro-2026",
-   "nome": "Conecta Agro 2026 (CCAgro)",
+   "id": "conecta-agro-2027",
+   "nome": "Conecta Agro – Top Farmers (CCAgro) 2027",
    "tipo": "Congresso",
    "segmentos": [
     "Gestão e mercado",
     "Máquinas e tecnologia"
    ],
-   "inicio": "2026-11-24",
-   "fim": "2026-11-25",
+   "inicio": "2027-06-01",
+   "fim": "2027-06-30",
    "cidade": "São Paulo",
    "uf": "SP",
-   "local": "São Paulo Expo",
+   "local": "A ser informado pelo organizador",
    "preco": "Consulte o organizador",
    "gratuito": false,
-   "link": "https://visitesaopaulo.com/evento/conecta-agro-2026-2026/",
-   "organizador": "GPO Conecta",
+   "link": "https://agrorevenda.com.br/sem-categoria/conecta-agro-top-farmers-e-adiado-para-junho-de-2027",
+   "organizador": "Grupo Conecta",
    "lat": -23.55,
-   "lon": -46.63
+   "lon": -46.63,
+   "dataAprox": "Data de 2027 ainda não divulgada pelo organizador. Edições anteriores: novembro (a edição prevista para novembro de 2026 foi adiada para junho de 2027)"
   },
   {
    "id": "encontro-brasileiro-de-bubalinocultores-2026",
@@ -4247,6 +4248,86 @@
    "organizador": "Fundação Chapadão",
    "lat": -18.79,
    "lon": -52.62
+  },
+  {
+   "id": "abertura-nacional-colheita-soja-2026",
+   "nome": "Abertura Nacional da Colheita da Soja 2025/26",
+   "tipo": "Dia de campo",
+   "segmentos": [
+    "Grãos",
+    "Gestão e mercado"
+   ],
+   "inicio": "2026-01-30",
+   "fim": "2026-01-30",
+   "cidade": "Porto Nacional",
+   "uf": "TO",
+   "local": "Fazenda Alto da Serra (Grupo Wink)",
+   "preco": "Gratuito, com inscrição",
+   "gratuito": true,
+   "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/a-abertura-nacional-da-colheita-da-soja-25-26-ja-tem-data-e-local/",
+   "organizador": "Canal Rural e Aprosoja Brasil, com coordenação técnica da Embrapa",
+   "lat": -10.71,
+   "lon": -48.42
+  },
+  {
+   "id": "feira-do-cerrado-2026",
+   "nome": "Feira do Cerrado 2026 (Cooxupé)",
+   "tipo": "Feira",
+   "segmentos": [
+    "Café",
+    "Máquinas e tecnologia"
+   ],
+   "inicio": "2026-02-04",
+   "fim": "2026-02-05",
+   "cidade": "Monte Carmelo",
+   "uf": "MG",
+   "local": "Núcleo da Cooxupé em Monte Carmelo",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://revistacultivar.com.br/noticias/cooxupe-define-datas-da-feira-do-cerrado-e-femagri-2026",
+   "organizador": "Cooxupé",
+   "lat": -18.72,
+   "lon": -47.5
+  },
+  {
+   "id": "femagri-2026",
+   "nome": "Femagri 2026",
+   "tipo": "Feira",
+   "segmentos": [
+    "Café",
+    "Máquinas e tecnologia"
+   ],
+   "inicio": "2026-03-18",
+   "fim": "2026-03-20",
+   "cidade": "Guaxupé",
+   "uf": "MG",
+   "local": "Guaxupé (Cooxupé)",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://revistacultivar.com.br/noticias/cooxupe-define-datas-da-feira-do-cerrado-e-femagri-2026",
+   "organizador": "Cooxupé",
+   "lat": -21.3,
+   "lon": -46.71
+  },
+  {
+   "id": "fenamilho-2027",
+   "nome": "Fenamilho 2027 (Festa Nacional do Milho)",
+   "tipo": "Exposição",
+   "segmentos": [
+    "Grãos",
+    "Pecuária de corte"
+   ],
+   "inicio": "2027-05-21",
+   "fim": "2027-05-30",
+   "cidade": "Patos de Minas",
+   "uf": "MG",
+   "local": "Parque de Exposições de Patos de Minas",
+   "preco": "Passaporte a partir de R$ 299 + taxas (1º lote)",
+   "gratuito": false,
+   "link": "https://prensamercosur.org/2026/11/03/fenamilho-2027-tera-nattan-e-zeze-di-camargo-veja-a-programacao/",
+   "organizador": "Prefeitura de Patos de Minas",
+   "lat": -18.58,
+   "lon": -46.52
   }
  ]
 }
