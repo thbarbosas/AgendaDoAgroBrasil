@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-08T07:38:59-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-08T13:43:58-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -4386,6 +4386,48 @@
    "organizador": "Associação Brasileira de Hereford e Braford (ABHB)",
    "lat": -29.86,
    "lon": -51.18
+  },
+  {
+   "id": "arapiraca-agroshow-2026",
+   "nome": "1ª Arapiraca AgroShow",
+   "tipo": "Feira",
+   "segmentos": [
+    "Máquinas e tecnologia",
+    "Gestão e mercado",
+    "Pescado"
+   ],
+   "inicio": "2026-04-16",
+   "fim": "2026-04-18",
+   "cidade": "Arapiraca",
+   "uf": "AL",
+   "local": "Centro de Convenções de Arapiraca",
+   "preco": "Gratuito",
+   "gratuito": true,
+   "link": "https://www.tnh1.com.br/noticia/nid/arapiraca-agroshow-esta-anunciada-para-abril/",
+   "organizador": "Prefeitura de Arapiraca",
+   "lat": -9.75,
+   "lon": -36.66
+  },
+  {
+   "id": "arapiraca-agroshow-2027",
+   "nome": "Arapiraca AgroShow 2027",
+   "tipo": "Feira",
+   "segmentos": [
+    "Máquinas e tecnologia",
+    "Gestão e mercado"
+   ],
+   "inicio": "2027-04-01",
+   "fim": "2027-04-30",
+   "dataAprox": "Data de 2027 ainda não divulgada pelo organizador. Edições anteriores: abril",
+   "cidade": "Arapiraca",
+   "uf": "AL",
+   "local": "Centro de Convenções de Arapiraca",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://www.tribunadosertao.com.br/cidades/2026/12/05/1037702-arapiraca-agroshow-2027-sera-apresentada-na-proxima-quarta-feira",
+   "organizador": "Prefeitura de Arapiraca e parceiros",
+   "lat": -9.75,
+   "lon": -36.66
   }
  ]
 }
