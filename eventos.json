@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-05T13:40:11-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-08T07:38:59-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -4367,6 +4367,25 @@
    "organizador": "Setor de Suínos da UFRGS",
    "lat": -30.03,
    "lon": -51.23
+  },
+  {
+   "id": "nacional-hereford-braford-2027",
+   "nome": "Exposição Nacional Hereford e Braford 2027",
+   "tipo": "Exposição",
+   "segmentos": [
+    "Pecuária de corte"
+   ],
+   "inicio": "2027-04-26",
+   "fim": "2027-05-01",
+   "cidade": "Esteio",
+   "uf": "RS",
+   "local": "Parque de Exposições Assis Brasil",
+   "preco": "Consulte no site oficial",
+   "gratuito": false,
+   "link": "https://www.comprerural.com/nacional-hereford-e-braford-confirma-periodo-de-realizacao-em-2027/",
+   "organizador": "Associação Brasileira de Hereford e Braford (ABHB)",
+   "lat": -29.86,
+   "lon": -51.18
   }
  ]
 }
