@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-08T13:43:58-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-09T07:39:21-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -4428,6 +4428,26 @@
    "organizador": "Prefeitura de Arapiraca e parceiros",
    "lat": -9.75,
    "lon": -36.66
+  },
+  {
+   "id": "aquishow-brasil-2027",
+   "nome": "Aquishow Brasil 2027",
+   "tipo": "Feira",
+   "segmentos": [
+    "Pescado"
+   ],
+   "inicio": "2027-06-01",
+   "fim": "2027-06-30",
+   "dataAprox": "Data de 2027 ainda não divulgada pelo organizador. Edições anteriores: junho",
+   "cidade": "Maringá",
+   "uf": "PR",
+   "local": "Maringá (PR)",
+   "preco": "Consulte o site oficial",
+   "gratuito": false,
+   "link": "https://aquishowbrasil.com.br/",
+   "organizador": "Aquishow Brasil / Peixe SP",
+   "lat": -23.42,
+   "lon": -51.94
   }
  ]
 }
