@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-09T07:39:21-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-09T13:45:29-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -361,8 +361,8 @@
    "local": "Camaru",
    "preco": "Consulte no site oficial",
    "gratuito": false,
-   "link": "https://www.google.com/search?q=Femec+2026+Uberlândia",
-   "organizador": "",
+   "link": "https://www.femec.com.br/",
+   "organizador": "Sindicato Rural de Uberlândia",
    "lat": -18.92,
    "lon": -48.28
   },
@@ -2840,15 +2840,15 @@
     "Máquinas e tecnologia",
     "Café"
    ],
-   "inicio": "2027-03-16",
-   "fim": "2027-03-19",
+   "inicio": "2027-04-12",
+   "fim": "2027-04-16",
    "cidade": "Uberlândia",
    "uf": "MG",
    "local": "Parque de Exposições Camaru",
    "preco": "Entrada gratuita",
    "gratuito": true,
-   "link": "https://www.passeios.org/eventos/datas-femec-2027/",
-   "organizador": "",
+   "link": "https://www.femec.com.br/",
+   "organizador": "Sindicato Rural de Uberlândia",
    "lat": -18.92,
    "lon": -48.28
   },
@@ -3044,8 +3044,8 @@
     "Pecuária de corte",
     "Gestão e mercado"
    ],
-   "inicio": "2027-04-01",
-   "fim": "2027-05-31",
+   "inicio": "2027-04-24",
+   "fim": "2027-05-02",
    "cidade": "Uberaba",
    "uf": "MG",
    "local": "Parque Fernando Costa",
@@ -3054,8 +3054,7 @@
    "link": "https://www.expozebu.com.br/",
    "organizador": "ABCZ",
    "lat": -19.75,
-   "lon": -47.93,
-   "dataAprox": "Data de 2027 ainda não divulgada pelo organizador. Edições anteriores: final de abril e início de maio"
+   "lon": -47.93
   },
   {
    "id": "expogrande-2027",
@@ -4448,6 +4447,64 @@
    "organizador": "Aquishow Brasil / Peixe SP",
    "lat": -23.42,
    "lon": -51.94
+  },
+  {
+   "id": "39ª-expopin-2027",
+   "nome": "39ª Expopin – Feira de Exposição Agropecuária de Parintins",
+   "tipo": "Exposição",
+   "segmentos": [
+    "Pecuária de corte",
+    "Leite"
+   ],
+   "inicio": "2027-03-31",
+   "fim": "2027-04-04",
+   "cidade": "Parintins",
+   "uf": "AM",
+   "local": "Parque de Exposições Luiz Lourenço de Souza",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://parintins.am.gov.br/",
+   "organizador": "Prefeitura de Parintins",
+   "lat": -2.63,
+   "lon": -56.74
+  },
+  {
+   "id": "milk-experience-2027",
+   "nome": "Milk Experience 2027",
+   "tipo": "Feira",
+   "segmentos": [
+    "Leite"
+   ],
+   "inicio": "2027-04-14",
+   "fim": "2027-04-15",
+   "cidade": "Recife",
+   "uf": "PE",
+   "local": "Recife Expo Center (Complexo Porto Novo)",
+   "preco": "Consulte o site oficial",
+   "gratuito": false,
+   "link": "https://milkexperience.com.br/",
+   "organizador": "Milk Experience",
+   "lat": -8.05,
+   "lon": -34.88
+  },
+  {
+   "id": "fescafe-2027",
+   "nome": "Fescafé 2027 – Expo Feira do Café de Ribeirão Claro",
+   "tipo": "Feira",
+   "segmentos": [
+    "Café"
+   ],
+   "inicio": "2027-07-01",
+   "fim": "2027-07-04",
+   "cidade": "Ribeirão Claro",
+   "uf": "PR",
+   "local": "Ribeirão Claro (PR)",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://portalbrasil.com.br/fescafe-2027-ribeirao-claro-programacao/",
+   "organizador": "Fescafé Ribeirão Claro",
+   "lat": -23.19,
+   "lon": -49.76
   }
  ]
 }
