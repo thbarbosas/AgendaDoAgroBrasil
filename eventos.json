@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-09T13:45:29-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-10T07:37:56-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -4505,6 +4505,104 @@
    "organizador": "Fescafé Ribeirão Claro",
    "lat": -23.19,
    "lon": -49.76
+  },
+  {
+   "id": "conbrasul-ovos-2027",
+   "nome": "Conbrasul Ovos 2027",
+   "tipo": "Congresso",
+   "segmentos": [
+    "Aves e suínos"
+   ],
+   "inicio": "2027-06-06",
+   "fim": "2027-06-08",
+   "cidade": "Gramado",
+   "uf": "RS",
+   "local": "Wish Serrano Resort & Convention",
+   "preco": "Inscrição paga",
+   "gratuito": false,
+   "link": "https://feedfood.com.br/conbrasul-ovos-2027-e-lancada-com-foco-em-negocios-e-bem-estar-animal/",
+   "organizador": "ASGAV e Programa Ovos RS",
+   "lat": -29.38,
+   "lon": -50.87
+  },
+  {
+   "id": "feav-vazante-2027",
+   "nome": "FEAV e Leilões 2027 – Feira do Agronegócio de Vazante",
+   "tipo": "Feira",
+   "segmentos": [
+    "Pecuária de corte",
+    "Leite"
+   ],
+   "inicio": "2027-06-25",
+   "fim": "2027-06-27",
+   "cidade": "Vazante",
+   "uf": "MG",
+   "local": "Fazenda Amoreira",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://correioregional.net/2026/12/07/feira-do-agronegocio-de-vazante-2027-ja-tem-data-marcada-25-26-e-27-de-junho/",
+   "organizador": "Organização da FEAV e Leilões",
+   "lat": -17.99,
+   "lon": -46.91
+  },
+  {
+   "id": "53-expoleite-2027",
+   "nome": "53ª Expoleite",
+   "tipo": "Exposição",
+   "segmentos": [
+    "Leite",
+    "Aves e suínos",
+    "Grãos"
+   ],
+   "inicio": "2027-07-01",
+   "fim": "2027-07-03",
+   "cidade": "Arapoti",
+   "uf": "PR",
+   "local": "Parque de Exposições da Capal",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "http://www.vozdopovoarapoti.com.br/2026/10/capal-anuncia-expoleite-2027-em-arapoti.html",
+   "organizador": "Capal Cooperativa Agroindustrial",
+   "lat": -24.16,
+   "lon": -49.83
+  },
+  {
+   "id": "19-simposio-brasil-sul-de-suinocultura-2027",
+   "nome": "19º Simpósio Brasil Sul de Suinocultura e 18ª Pig Fair",
+   "tipo": "Simpósio",
+   "segmentos": [
+    "Aves e suínos"
+   ],
+   "inicio": "2027-08-10",
+   "fim": "2027-08-12",
+   "cidade": "Chapecó",
+   "uf": "SC",
+   "local": "Chapecó (local a confirmar pelo organizador)",
+   "preco": "Inscrição paga",
+   "gratuito": false,
+   "link": "https://www.rcnonline.com.br/eventos/2026/11/2765440-nucleovet-prepara-agenda-de-simposios-para-2027.html",
+   "organizador": "Nucleovet",
+   "lat": -27.1,
+   "lon": -52.62
+  },
+  {
+   "id": "16-simposio-brasil-sul-de-bovinocultura-de-leite-2027",
+   "nome": "16º Simpósio Brasil Sul de Bovinocultura de Leite e 11ª Milk Fair",
+   "tipo": "Simpósio",
+   "segmentos": [
+    "Leite"
+   ],
+   "inicio": "2027-10-05",
+   "fim": "2027-10-07",
+   "cidade": "Chapecó",
+   "uf": "SC",
+   "local": "Chapecó (local a confirmar pelo organizador)",
+   "preco": "Inscrição paga",
+   "gratuito": false,
+   "link": "https://www.rcnonline.com.br/eventos/2026/11/2765440-nucleovet-prepara-agenda-de-simposios-para-2027.html",
+   "organizador": "Nucleovet",
+   "lat": -27.1,
+   "lon": -52.62
   }
  ]
 }
