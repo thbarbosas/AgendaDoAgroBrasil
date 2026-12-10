@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-10T07:37:56-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-10T13:45:00-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -4603,6 +4603,45 @@
    "organizador": "Nucleovet",
    "lat": -27.1,
    "lon": -52.62
+  },
+  {
+   "id": "passarela-da-soja-2027",
+   "nome": "29ª Passarela da Soja, Milho e Culturas Alternativas",
+   "tipo": "Dia de campo",
+   "segmentos": [
+    "Grãos"
+   ],
+   "inicio": "2027-02-27",
+   "fim": "2027-02-27",
+   "cidade": "Luís Eduardo Magalhães",
+   "uf": "BA",
+   "local": "Campo experimental da Fundação Bahia (Oeste baiano)",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://revistacultivar.com.br/noticias/fundacao-bahia-prepara-29a-passarela-para-fevereiro-de-2027",
+   "organizador": "Fundação Bahia",
+   "lat": -12.09,
+   "lon": -45.8
+  },
+  {
+   "id": "agrofest-sao-francisco-pb-2027",
+   "nome": "Agrofest São Francisco 2027 (Festa do Bode)",
+   "tipo": "Feira",
+   "segmentos": [
+    "Pecuária de corte",
+    "Gestão e mercado"
+   ],
+   "inicio": "2027-01-09",
+   "fim": "2027-01-10",
+   "cidade": "São Francisco",
+   "uf": "PB",
+   "local": "São Francisco (PB), durante a 67ª Festa do Bode",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://www.reporterpb.com.br/noticia/sao-francisco/2026/12/04/geroncio-junior-anuncia-agrofest-destaca-equilibrio-financeiro-e-projeta-crescimento-economico-de-sao-francisco-video/195417.html",
+   "organizador": "Prefeitura de São Francisco (PB), com Governo da Paraíba, Sebrae, BNB e Empaer",
+   "lat": -6.61,
+   "lon": -38.09
   }
  ]
 }
