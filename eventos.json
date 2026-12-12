@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-12T07:39:41-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-12T13:38:59-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -4680,6 +4680,26 @@
    "organizador": "Confea / Crea-MS",
    "lat": -20.44,
    "lon": -54.65
+  },
+  {
+   "id": "agri-summit-brazil-2027",
+   "nome": "Agri Summit Brazil 2027",
+   "tipo": "Congresso",
+   "segmentos": [
+    "Máquinas e tecnologia",
+    "Gestão e mercado"
+   ],
+   "inicio": "2027-03-02",
+   "fim": "2027-03-04",
+   "cidade": "Campinas",
+   "uf": "SP",
+   "local": "Campinas (SP) – local a confirmar",
+   "preco": "A confirmar com o organizador",
+   "gratuito": false,
+   "link": "https://cnabrasil.org.br/noticias/sistema-cna-faeal-senar-icna-inicia-participacao-no-neon-2026-com-visita-de-giovanna-antonelli-e-lancamento-do-agri-summit-brazil-2027",
+   "organizador": "Instituto CNA e FAEC",
+   "lat": -22.9056,
+   "lon": -47.0608
   }
  ]
 }
