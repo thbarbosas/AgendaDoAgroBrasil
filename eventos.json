@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-11T13:38:38-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-12T07:39:41-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -4661,6 +4661,25 @@
    "organizador": "Prefeitura de São Francisco (PB), com Governo da Paraíba, Sebrae, BNB e Empaer",
    "lat": -6.61,
    "lon": -38.09
+  },
+  {
+   "id": "soea-2027",
+   "nome": "Soea 2027 – Semana Oficial da Engenharia e da Agronomia",
+   "tipo": "Congresso",
+   "segmentos": [
+    "Gestão e mercado"
+   ],
+   "inicio": "2027-10-05",
+   "fim": "2027-10-09",
+   "cidade": "Campo Grande",
+   "uf": "MS",
+   "local": "Campo Grande (MS) – local a confirmar",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://acritica.net/cidades/campo-grande-sede-soea-2027-semana-engenharia-agronomia/",
+   "organizador": "Confea / Crea-MS",
+   "lat": -20.44,
+   "lon": -54.65
   }
  ]
 }
