@@ -1,49 +1,49 @@
 {
   ".github/workflows/graphify.yml": {
-    "mtime": 1797158414.417831,
-    "seen": 1797158424.347498,
+    "mtime": 1797179975.3623176,
+    "seen": 1797179985.5248246,
     "ast_hash": "42bc6131ffb75d78697ee60424befa2c",
     "semantic_hash": ""
   },
   "eventos.json": {
-    "mtime": 1797158414.417831,
-    "seen": 1797158424.347505,
-    "ast_hash": "3ae2d281bc32dbbed3a79a2ec4825be6",
+    "mtime": 1797179975.3623176,
+    "seen": 1797179985.524832,
+    "ast_hash": "ee54e448e64ab6000d44241fb7100d42",
     "semantic_hash": ""
   },
   "mapa.json": {
-    "mtime": 1797158414.4190161,
-    "seen": 1797158424.3475091,
+    "mtime": 1797179975.363594,
+    "seen": 1797179985.5248358,
     "ast_hash": "ddab85bc3ac5dd19c11cf57164d1808c",
     "semantic_hash": ""
   },
   "newsletter/gerar_email.py": {
-    "mtime": 1797158414.419794,
-    "seen": 1797158424.3475177,
+    "mtime": 1797179975.3642752,
+    "seen": 1797179985.5248387,
     "ast_hash": "b36c3fc4fa4652798eacbf88ddbd27e8",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797158414.417831,
-    "seen": 1797158424.3475206,
+    "mtime": 1797179975.3623176,
+    "seen": 1797179985.5248413,
     "ast_hash": "65dd62a9741dbdb6f8debf84a44b33f4",
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1797158414.4190161,
-    "seen": 1797158424.3475225,
+    "mtime": 1797179975.363594,
+    "seen": 1797179985.5248432,
     "ast_hash": "bfcab8471d4e96cdfffb40bfb498e720",
     "semantic_hash": ""
   },
   "newsletter/previa-lembretes.html": {
-    "mtime": 1797158414.419794,
-    "seen": 1797158424.3475246,
+    "mtime": 1797179975.3649662,
+    "seen": 1797179985.5248454,
     "ast_hash": "602fa5f6c018852548d546bed322fb61",
     "semantic_hash": ""
   },
   "newsletter/previa-semana.html": {
-    "mtime": 1797158414.419794,
-    "seen": 1797158424.347527,
+    "mtime": 1797179975.3649662,
+    "seen": 1797179985.5248475,
     "ast_hash": "b16a40f0c634338d42e4f2991790f70f",
     "semantic_hash": ""
   }
