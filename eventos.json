@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-13T13:39:11-03:00",
-  "turno": "tarde",
+  "atualizadoEm": "2026-12-14T07:39:13-03:00",
+  "turno": "manhã",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -4700,6 +4700,47 @@
    "organizador": "Instituto CNA e FAEC",
    "lat": -22.9056,
    "lon": -47.0608
+  },
+  {
+   "id": "agrotres-2027",
+   "nome": "AgroTrês 2027",
+   "tipo": "Feira",
+   "segmentos": [
+    "Máquinas e tecnologia",
+    "Pecuária de corte",
+    "Leite",
+    "Gestão e mercado"
+   ],
+   "inicio": "2027-07-08",
+   "fim": "2027-07-10",
+   "cidade": "Três Corações",
+   "uf": "MG",
+   "local": "Parque de Exposições de Três Corações",
+   "preco": "A confirmar com o organizador",
+   "gratuito": false,
+   "link": "https://www.instagram.com/feiraagrotres/",
+   "organizador": "Feira AgroTrês",
+   "lat": -21.695,
+   "lon": -45.2553
+  },
+  {
+   "id": "expo-londrina-leite-2026",
+   "nome": "Expo Londrina Leite 2026",
+   "tipo": "Exposição",
+   "segmentos": [
+    "Leite"
+   ],
+   "inicio": "2026-11-20",
+   "fim": "2026-11-22",
+   "cidade": "Londrina",
+   "uf": "PR",
+   "local": "Parque de Exposições Governador Ney Braga",
+   "preco": "Entrada gratuita",
+   "gratuito": true,
+   "link": "https://www.canalrural.com.br/pecuaria/apos-30-anos-expo-londrina-leite-volta-ao-calendario-de-eventos-com-foco-em-inovacao-e-producao-leiteira/",
+   "organizador": "Sociedade Rural do Paraná (SRP) e ANPPL",
+   "lat": -23.3045,
+   "lon": -51.1696
   }
  ]
 }
