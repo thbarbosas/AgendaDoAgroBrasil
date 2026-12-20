@@ -1,7 +1,7 @@
 {
  "meta": {
-  "atualizadoEm": "2026-12-14T07:39:13-03:00",
-  "turno": "manhã",
+  "atualizadoEm": "2026-12-20T17:50:00-03:00",
+  "turno": "tarde",
   "agenda": "Atualização automática às 7h37 e às 13h37 (horário de Brasília)",
   "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa do agro. Onde o site oficial não foi confirmado, o botão abre uma busca. Confirme sempre antes de se programar."
  },
@@ -3083,14 +3083,14 @@
     "Pecuária de corte",
     "Grãos"
    ],
-   "inicio": "2027-04-01",
-   "fim": "2027-04-11",
+   "inicio": "2027-05-06",
+   "fim": "2027-05-16",
    "cidade": "Campo Grande",
    "uf": "MS",
    "local": "Parque de Exposições Laucídio Coelho",
    "preco": "Consulte no site oficial",
    "gratuito": false,
-   "link": "https://acritica.net/agro/expogrande-2027-nova-data-1-a-11-abril-campo-grande/",
+   "link": "https://acritica.net/agro/expogrande-2027-maio-campo-grande-laucidio-coelho/",
    "organizador": "Acrissul",
    "lat": -20.45,
    "lon": -54.62
@@ -4741,6 +4741,46 @@
    "organizador": "Sociedade Rural do Paraná (SRP) e ANPPL",
    "lat": -23.3045,
    "lon": -51.1696
+  },
+  {
+   "id": "feira-do-cerrado-2027",
+   "nome": "Feira do Cerrado 2027 (Cooxupé)",
+   "tipo": "Feira",
+   "segmentos": [
+    "Café",
+    "Máquinas e tecnologia"
+   ],
+   "inicio": "2027-02-03",
+   "fim": "2027-02-04",
+   "cidade": "Monte Carmelo",
+   "uf": "MG",
+   "local": "Núcleo da Cooxupé em Monte Carmelo",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://www.canalrural.com.br/agricultura/cooxupe-anuncia-calendario-da-feira-do-cerrado-e-da-femagri-para-2027/",
+   "organizador": "Cooxupé",
+   "lat": -18.72,
+   "lon": -47.5
+  },
+  {
+   "id": "abertura-nacional-colheita-soja-2027",
+   "nome": "Abertura Nacional da Colheita da Soja 2026/27",
+   "tipo": "Dia de campo",
+   "segmentos": [
+    "Grãos",
+    "Gestão e mercado"
+   ],
+   "inicio": "2027-03-19",
+   "fim": "2027-03-19",
+   "cidade": "Tupanciretã",
+   "uf": "RS",
+   "local": "Tupanciretã (região Central do RS)",
+   "preco": "Consulte o organizador",
+   "gratuito": false,
+   "link": "https://www.canalrural.com.br/agricultura/tupancireta-sediara-abertura-nacional-da-colheita-da-soja-em-2027/",
+   "organizador": "Canal Rural (Projeto Soja Brasil)",
+   "lat": -29.08,
+   "lon": -53.83
   }
  ]
 }
